@@ -1,0 +1,31 @@
+# Built programs: attach them to a GitHub Release instead of committing them
+dist/
+dist-linux/
+build/
+.build-venv/
+*.spec
+__pycache__/
+
+# Private to one person's machine: settings (they hold the encrypted Plex token) and the catalogs made
+plex-catalog-settings.json
+*.pdf
+
+# Older versions and working files
+OLD/
+PLEX CATALOG_v0-*
+go-gui.bat
+new ideas.txt
+*.docx
+alphabet example.*
+
+# Artwork: only the pictures the program uses
+ARTWORK/*
+!ARTWORK/PLEX Catalog Icon (v2).png
+!ARTWORK/PLEX Catalog Icon (v2).ico
+!ARTWORK/cup-of-coffee.png
+!ARTWORK/film strip cat 04.jpg
+
+# Old style files this version doesn't use
+jj_marquee_ctk.py
+jj_stylish_dashboard_ctk.py
+jj_about_coffee_ctk.py
