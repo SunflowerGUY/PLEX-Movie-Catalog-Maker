@@ -6,7 +6,9 @@ Turn your Plex movie library into a **printable PDF catalog**: every poster, in 
 
 ## What you get
 
-![A PDF catalog of your entire Plex movie collection, presented as movie posters and a text listing](docs/catalog-illustration.jpg)
+![A PDF catalog of your Plex movie library, presented as movie posters and a text listing](docs/catalog-library.jpg)
+
+![A PDF catalog of your Plex movie collections, presented as movie posters and a text listing](docs/catalog-collections.jpg)
 
 - **Posters, A to Z.** Six across on A4 pages, each with its title and year underneath (you can switch the captions off).
 - **A big letter tile** starts each alphabetical group. Titles that begin with "The" are filed under the next word, so *The Mating Season* is under **M**.
