@@ -1,6 +1,6 @@
 # PLEX Movie Catalog Maker
 
-Turn your Plex movie library into a **printable PDF catalog**: every poster, in alphabetical order, with a text listing at the end.
+Turn your Plex movie library into a **printable PDF catalog**: every poster, in alphabetical order, with text listings of your movies and collections at the end.
 
 ![PLEX Movie Catalog Maker (the program's heading reads PLEX Cat-a-Log)](docs/screenshot.jpg)
 
@@ -8,14 +8,12 @@ Turn your Plex movie library into a **printable PDF catalog**: every poster, in 
 
 ![A PDF catalog of your Plex movie library, presented as movie posters and a text listing](docs/catalog-library.jpg)
 
-![A PDF catalog of your Plex movie collections, presented as movie posters and a text listing](docs/catalog-collections.jpg)
-
 - **Posters, A to Z.** Six across on A4 pages, each with its title and year underneath (you can switch the captions off).
 - **A big letter tile** starts each alphabetical group. Titles that begin with "The" are filed under the next word, so *The Mating Season* is under **M**.
 - **PDF bookmarks** for every letter and for the movie list, so you can jump straight to the **K**s.
 - **A text listing** of every title and year follows the posters, in three columns.
 - Page numbers ("Page 3 of 22"), the movie count and today's date on the first page.
-- **A separate Collections PDF**, made every time: each of your Plex collections starts with its own poster, in a blue frame, followed by the posters of the movies in it, then a text list of every collection and its movies. Same design, same bookmarks.
+- **A collection list** ends the PDF: every one of your Plex collections and the movies in it, as text.
 - It finds your movie libraries for you, names the catalog after your Plex server, and opens the PDF when it's done.
 
 It only reads from your own Plex server. Nothing is sent anywhere else.
@@ -27,7 +25,7 @@ Download **PLEX-CATALOG.exe** from the [Releases](../../releases) page and run i
 
 ```
 py -m pip install customtkinter requests reportlab pillow
-py "PLEX CATALOG_v1-1-W.py"
+py "PLEX CATALOG_v1-2-W.py"
 ```
 
 ### Linux
@@ -45,9 +43,9 @@ For the whimsical heading lettering, also `sudo apt install fonts-comic-neue`. T
 
 1. Make sure **Plex Media Server is running** (the default address is `http://127.0.0.1:32400`; change it if your server is elsewhere).
 2. Paste your **Plex token** (see below). It is checked automatically, and your movie libraries appear in the **Library** box.
-3. Pick the library, check the **Title**, choose the **Save Folder**, then press **Create catalogs**.
+3. Pick the library, check the **Title**, choose the **Save Folder**, then press **Create catalog**.
 
-You get two PDFs in that folder, named after your Plex server: the movie catalog (`__STUDIO-3-Movie-Catalog.pdf`) and the Collections PDF (`__STUDIO-3-Movie-Collections.pdf`). Both open when they are done (the Collections PDF first, then the catalog; most PDF viewers show them as tabs in one window, and the app reminds you of that once). Collections follow the order they have in Plex, and a movie that belongs to several collections appears in each. If the library has no collections, only the catalog is made. **File > Open the Collections PDF** opens it again later.
+You get one PDF in that folder, named after your Plex server (`__STUDIO-3-Movie-Catalog.pdf`), and it opens when it is done. It holds the posters, then the movie list, then the collection list. Collections follow the order they have in Plex, and a movie that belongs to several collections is listed under each. If the library has no collections, the collection list is left out. **File > Open the PDF** opens it again later.
 
 A paw-print trail fills in as the posters are collected. **Abort** stops it. Large libraries take a few minutes, because every poster is fetched from the server.
 
